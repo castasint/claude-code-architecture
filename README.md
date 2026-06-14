@@ -6,7 +6,7 @@ bash safety pipeline, MCP & extensibility, telemetry, a searchable ~648-entry
 environment-variable explorer, a catalog of ~196 prompts found in the build, and
 a high-level map of the documented product surface.
 
-**Live site:** https://castasint.github.io/claude-code-2.1.177-dossier/
+**Live site:** https://castasint.github.io/claude-code-architecture/
 
 ## What's here
 - `index.html` — the full interactive dossier (self-contained; web fonts only).
