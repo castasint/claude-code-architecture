@@ -1,0 +1,7 @@
+# Anthropic's proprietary binary + extracted bundles — never publish these
+raw/
+
+# local cruft
+.DS_Store
+*.bak
+*.bak-*
